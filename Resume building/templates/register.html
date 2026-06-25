@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Screening</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        <i class="fas fa-clipboard-list"></i>
+
+        <div>
+            <h2>ATS SYSTEM</h2>
+            <p>Smart Recruitment Solution</p>
+        </div>
+    </div>
+
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/screening">Screening</a></li>
+    </ul>
+
+</nav>
+
+<section class="form-section">
+
+    <div class="form-container">
+
+        <h1>Resume Screening Form</h1>
+
+        <form action="/screen" method="POST">
+
+            <div class="input-group">
+                <i class="fas fa-user"></i>
+                <input type="text"
+                       name="name"
+                       placeholder="Enter Full Name"
+                       required>
+            </div>
+
+            <div class="input-group">
+                <i class="fas fa-envelope"></i>
+                <input type="email"
+                       name="email"
+                       placeholder="Enter Email Address"
+                       required>
+            </div>
+
+            <div class="input-group">
+                <i class="fas fa-graduation-cap"></i>
+                <input type="text"
+                       name="qualification"
+                       placeholder="Qualification"
+                       required>
+            </div>
+
+            <div class="input-group">
+                <i class="fas fa-briefcase"></i>
+                <input type="number"
+                       name="experience"
+                       placeholder="Experience (Years)"
+                       required>
+            </div>
+
+            <div class="input-group">
+                <i class="fas fa-code"></i>
+                <input type="text"
+                       name="skills"
+                       placeholder="Skills (Python, SQL, Django)"
+                       required>
+            </div>
+
+            <div class="input-group">
+                <i class="fas fa-laptop-code"></i>
+
+                <select name="jobrole" required>
+
+                    <option value="">
+                        Select Job Role
+                    </option>
+
+                    <option value="Python Developer">
+                        Python Developer
+                    </option>
+
+                    <option value="Java Developer">
+                        Java Developer
+                    </option>
+
+                    <option value="Web Developer">
+                        Web Developer
+                    </option>
+
+                    <option value="Data Analyst">
+                        Data Analyst
+                    </option>
+
+                </select>
+
+            </div>
+
+            <button type="submit" class="submit-btn">
+                Start Screening
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <p>&copy; 2026 Resume Screening & Application Tracking System</p>
+
+    <p>
+        Developed by:
+        <span>Rangayyagari Reeta</span>
+    </p>
+
+    <p>
+        <a href="https://www.linkedin.com/in/rangayyagari-reeta"
+           target="_blank"
+           class="linkedin-link">
+           LinkedIn: Rangayyagari Reeta
+        </a>
+    </p>
+
+</footer>
+
+</body>
+</html>

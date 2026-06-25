@@ -1,0 +1,397 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#06194d;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+    width:100%;
+    background:#031238;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 60px;
+    border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo i{
+    font-size:40px;
+    color:#1da1ff;
+}
+
+.logo h2{
+    font-size:32px;
+    font-weight:700;
+}
+
+.logo p{
+    font-size:13px;
+    color:#d6d6d6;
+}
+
+.navbar ul{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+.navbar ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:17px;
+    transition:0.3s;
+}
+
+.navbar ul li a:hover{
+    color:#2db5ff;
+}
+
+.start-btn{
+    text-decoration:none;
+    color:white;
+    background:linear-gradient(90deg,#0066ff,#16c8ff);
+    padding:12px 25px;
+    border-radius:10px;
+    font-weight:600;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    min-height:80vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:50px 20px;
+
+    background:
+    radial-gradient(circle at center,
+    rgba(0,80,255,0.4),
+    transparent 60%);
+}
+
+.hero-content{
+    max-width:1000px;
+}
+
+.hero h1{
+    font-size:70px;
+    line-height:1.1;
+    font-weight:800;
+}
+
+.hero h3{
+    margin-top:20px;
+    font-size:28px;
+    font-weight:400;
+}
+
+.hero p{
+    margin:30px auto;
+    max-width:850px;
+    font-size:20px;
+    line-height:1.8;
+    color:#d8e6ff;
+}
+
+.hero-btn{
+    padding:18px 50px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(90deg,#0066ff,#1ac9ff);
+    color:white;
+    font-size:22px;
+    cursor:pointer;
+}
+
+.hero-btn:hover{
+    transform:translateY(-3px);
+}
+
+/* ================= FEATURES ================= */
+
+.features{
+    padding:70px 50px;
+    text-align:center;
+}
+
+.features h2{
+    font-size:52px;
+    margin-bottom:50px;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.card{
+    width:300px;
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.1);
+    padding:35px 25px;
+    border-radius:18px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    margin:20px 0;
+    font-size:28px;
+}
+
+.card p{
+    line-height:1.8;
+    color:#dbe5ff;
+}
+
+.icon{
+    font-size:65px;
+}
+
+.blue{
+    color:#2da3ff;
+}
+
+.purple{
+    color:#9c6dff;
+}
+
+.green{
+    color:#18d37a;
+}
+
+.orange{
+    color:#ffb31f;
+}
+
+/* ================= FORM PAGE ================= */
+
+.form-section{
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+.form-container{
+    width:100%;
+    max-width:650px;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:20px;
+    padding:40px;
+}
+
+.form-container h1{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.input-group{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    background:rgba(255,255,255,0.08);
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+.input-group i{
+    color:#36b3ff;
+    font-size:18px;
+}
+
+.input-group input,
+.input-group select{
+    width:100%;
+    background:transparent;
+    border:none;
+    outline:none;
+    color:white;
+    font-size:16px;
+}
+
+.input-group select option{
+    color:black;
+}
+
+/* ================= BUTTON ================= */
+
+.submit-btn{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:linear-gradient(90deg,#0066ff,#18c7ff);
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+
+/* ================= RESULT PAGE ================= */
+
+.result-section{
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.result-card{
+    width:700px;
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.1);
+    border-radius:20px;
+    padding:40px;
+    text-align:center;
+}
+
+.result-card h1{
+    margin-bottom:30px;
+}
+
+.score-circle{
+    width:180px;
+    height:180px;
+    margin:20px auto;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:40px;
+    font-weight:700;
+    background:linear-gradient(135deg,#00a2ff,#00ffe1);
+}
+
+.details{
+    margin-top:25px;
+    text-align:left;
+}
+
+.details p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+.missing-skills{
+    margin-top:25px;
+    text-align:left;
+}
+
+.missing-skills h3{
+    color:#39b9ff;
+    margin-bottom:10px;
+}
+
+.missing-skills ul{
+    padding-left:20px;
+}
+
+.missing-skills li{
+    margin:8px 0;
+}
+
+.btn-group{
+    margin-top:20px;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:#031238;
+    text-align:center;
+    padding:30px;
+    margin-top:50px;
+}
+
+footer p{
+    margin:8px 0;
+}
+
+footer span{
+    color:#ffc400;
+    font-weight:700;
+}
+
+/* ================= LINKEDIN ================= */
+
+.linkedin-link{
+    color:#38bdf8;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.linkedin-link:hover{
+    color:#ffffff;
+    text-decoration:underline;
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:20px;
+        padding:20px;
+    }
+
+    .navbar ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero h1{
+        font-size:40px;
+    }
+
+    .hero h3{
+        font-size:18px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .features h2{
+        font-size:36px;
+    }
+
+    .card{
+        width:100%;
+    }
+
+    .result-card{
+        width:100%;
+    }
+}
